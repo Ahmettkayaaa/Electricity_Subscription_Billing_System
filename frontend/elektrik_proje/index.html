@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electric Company | Müşteri Portalı</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">ELECTRIC COMPANY</a>
+            
+            <ul class="nav-links">
+                <li><a href="#hizmetler">Hizmetlerimiz</a></li>
+                <li><a href="#haberler">Duyurular & Haberler</a></li>
+                <li><a href="#tarife">Tarifeler</a></li>
+                <li><a href="#contact">İletişim</a></li>
+            </ul>
+
+            <div class="nav-auth">
+                <a href="#login" class="login-btn" id="navAuthBtn">Giriş Yap / Kayıt Ol</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="hero-badge">Kesintisiz & Sürdürülebilir Enerji</span>
+                <h1>Geleceğin Enerjisi Güvenle Evinizde</h1>
+                <p>Elektrik abonelik işlemlerinizi, fatura ödemelerinizi ve anlık arıza takiplerinizi tek bir platform üzerinden hızlıca gerçekleştirin.</p>
+            </div>
+
+          <div class="hero-card">
+                <h3>Hızlı Fatura Sorgulama</h3>
+                <p>Güvenliğiniz için abone numaranız ve T.C. Kimlik numaranızı giriniz.</p>
+                <form class="hero-form" onsubmit="event.preventDefault();">
+                    <div class="input-group">
+                        <label for="aboneNo">Abone / Tesisat No</label>
+                        <input type="text" id="aboneNo" placeholder="Örn: AB-100002" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="sorguTcNo">T.C. Kimlik No</label>
+                        <input type="text" id="sorguTcNo" placeholder="11 haneli T.C. Kimlik No" maxlength="11" minlength="11" required>
+                    </div>
+                    <button type="submit" class="hero-search-btn">Güvenli Fatura Sorgula</button>
+                </form>
+            </div>
+    </section>
+
+    <!-- NEWS AND ANNOUNCEMENTS -->
+    <div id="haberler" class="menu-category" data-category="haberler">
+        <h3 class="category-title">Haberler ve Duyurular</h3>
+        <div class="menu-container">
+            <div class="menu-card">
+                <img src="images/picture1.jpg.webp" alt="Planlı Bakım Kesintisi">
+                <h4>Planlı Şebeke Bakım Çalışması</h4>
+                <p>Şebeke yenileme çalışmaları kapsamında 12 Kasım günü belirli bölgelerde elektrik kesintisi yaşanacaktır.</p>
+                <div class="card-footer">
+                    <span class="date">10 Kasım 2026</span>
+                    <button class="action-btn">Devamını Oku</button>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="images/picture2.jpg.webp" alt="Yenilenebilir Enerji Yatırımı">
+                <h4>Yenilenebilir Enerji Yatırımlarımız Sürüyor</h4>
+                <p>Bölgemizdeki güneş enerjisi santralleri ile daha yeşil ve sürdürülebilir bir altyapı inşa ediyoruz.</p>
+                <div class="card-footer">
+                    <span class="date">05 Kasım 2026</span>
+                    <button class="action-btn">Devamını Oku</button>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="images/picture3.jpg.webp" alt="Kış Ayları Tasarruf Rehberi">
+                <h4>Kış Aylarında Elektrik Tasarrufu İpuçları</h4>
+                <p>Ev ve iş yerlerinizde elektrik tüketimini optimize ederek faturanızı düşürebileceğiniz pratik yöntemler.</p>
+                <div class="card-footer">
+                    <span class="date">28 Ekim 2026</span>
+                    <button class="action-btn">Devamını Oku</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- QUICK ACTIONS & SERVICES SECTION -->
+    <div id="hizmetler" class="quick-actions-container">
+        <h3 class="section-title">Hızlı İşlemler & Hizmetler</h3>
+        
+        <div class="actions-grid">
+            <!-- Card 1: Invoice Payment -->
+            <div class="action-card">
+                <div class="card-header-banner">
+                    <h4>Fatura Ödeme</h4>
+                </div>
+                <div class="card-body">
+                    <p>Abone numaranız ile anında borç sorgulayın ve komisyonsuz hızlıca ödeyin.</p>
+                    <button id="btnCardPay" class="action-btn-primary">Fatura Öde</button>
+                </div>
+            </div>
+
+           <!-- Card 2: Electricity Consumption Support -->
+            <div class="action-card">
+                <div class="card-header-banner">
+                    <h4>Elektrik Tüketim Desteği</h4>
+                </div>
+                <div class="card-body">
+                    <p>Devlet destekli elektrik yardımı başvuruları ve hak sahipliği sorgulama işlemleri.</p>
+                    <button id="btnCardSupport" class="action-btn-primary">Başvuru Yap</button>
+                </div>
+            </div>
+
+            <!-- Card 3: Outage & Fault Reporting -->
+            <div class="action-card">
+                <div class="card-header-banner">
+                    <h4>Anlık Arıza Bildirimi</h4>
+                </div>
+                <div class="card-body">
+                    <p>Bölgenizdeki kesintileri bildirin veya hızlıca arıza kaydı oluşturun.</p>
+                    <button id="btnCardFault" class="action-btn-primary">Arıza Bildir</button>
+                </div>
+            </div>
+
+            <!-- Card 4: Tariff & Bill Calculator -->
+            <div class="action-card">
+                <div class="card-header-banner">
+                    <h4>Tarife ve Fatura Hesapla</h4>
+                </div>
+                <div class="card-body">
+                    <p>Tüketim alışkanlıklarınıza en uygun avantajlı elektrik tarifesini hesaplayın.</p>
+                    <button id="btnCardCalc" class="action-btn-primary">Hesapla</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 1. LOGIN / REGISTER TABBED MODAL -->
+    <div id="loginModal" class="modal-overlay">
+        <div class="modal-content">
+            <span class="close-modal-btn" data-close="loginModal">&times;</span>
+            
+            <div class="auth-tabs">
+                <button type="button" class="auth-tab active" id="tabLogin">Giriş Yap</button>
+                <button type="button" class="auth-tab" id="tabRegister">Kayıt Ol</button>
+            </div>
+
+            <!-- Login Form -->
+            <div id="loginSection">
+                <div class="modal-header">
+                    <h2>Müşteri Girişi</h2>
+                    <p>Elektrik abonelik işlemleriniz için giriş yapın.</p>
+                </div>
+                <form id="loginForm" class="modal-form">
+                    <div class="form-group">
+                        <label for="tcNo">T.C. Kimlik / VK No</label>
+                        <input type="text" id="tcNo" placeholder="11 haneli T.C. Kimlik Numaranız" maxlength="11" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Şifre</label>
+                        <input type="password" id="password" placeholder="Şifreniz" required>
+                    </div>
+                    <button type="submit" class="modal-submit-btn">Giriş Yap</button>
+                </form>
+            </div>
+
+            <!-- New Customer Registration Form -->
+            <div id="registerSection" style="display: none;">
+                <div class="modal-header">
+                    <h2>Yeni Abonelik Kaydı</h2>
+                    <p>Hızlıca müşteri kaydı oluşturun.</p>
+                </div>
+                <form id="registerForm" class="modal-form">
+                    <div class="form-group">
+                        <label for="regFullName">Ad Soyad</label>
+                        <input type="text" id="regFullName" placeholder="Örn: Ahmet Yılmaz" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="regTcNo">T.C. Kimlik Numarası</label>
+                        <input type="text" id="regTcNo" placeholder="11 haneli T.C. Kimlik No" maxlength="11" minlength="11" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="regPassword">Şifre Belirleyin</label>
+                        <input type="password" id="regPassword" placeholder="En az 4 karakter" minlength="4" required>
+                    </div>
+                    <button type="submit" class="modal-submit-btn">Kayıt Ol</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+        <!-- 2. CUSTOMER DASHBOARD MODAL -->
+    <div id="customerPanelModal" class="modal-overlay">
+        <div class="modal-content">
+            <span class="close-modal-btn" data-close="customerPanelModal">&times;</span>
+            <div class="modal-header">
+                <h2>Müşteri Panelim</h2>
+                <p id="panelWelcomeText">Hesap bilgileriniz ve güvenlik ayarlarınız.</p>
+            </div>
+
+            <div class="panel-info-box">
+                <div><strong>Ad Soyad:</strong> <span id="panelFullName">-</span></div>
+                <div><strong>T.C. Kimlik No:</strong> <span id="panelNationalId">-</span></div>
+                <div><strong>Müşteri ID:</strong> #<span id="panelCustomerId">-</span></div>
+            </div>
+
+            <h4 style="margin: 18px 0 10px 0; color: #0f172a;">Şifre Değiştir</h4>
+            <form id="changePasswordForm" class="modal-form">
+                <div class="form-group">
+                    <label for="oldPassword">Mevcut Şifre</label>
+                    <input type="password" id="oldPassword" placeholder="Mevcut şifreniz" required>
+                </div>
+                <div class="form-group">
+                    <label for="newPassword">Yeni Şifre</label>
+                    <input type="password" id="newPassword" placeholder="Yeni şifreniz" minlength="4" required>
+                </div>
+                <button type="submit" class="modal-submit-btn">Şifreyi Güncelle</button>
+            </form>
+
+            <button type="button" id="logoutBtn" class="btn-logout">Güvenli Çıkış Yap</button>
+        </div>
+    </div>
+
+   <!-- 3. INVOICE INQUIRY & PAYMENT MODAL -->
+    <div id="invoiceModal" class="modal-overlay">
+        <div class="modal-content invoice-modal-content">
+            <span class="close-modal-btn" data-close="invoiceModal">&times;</span>
+            <div class="modal-header">
+                <h2>Fatura Bilgileriniz</h2>
+                <p id="invoiceSubscriberInfo">Abone faturaları aşağıda listelenmiştir.</p>
+            </div>
+
+            <!-- Inquiry Search Bar -->
+            <form id="modalInvoiceSearchForm" style="display: flex; gap: 8px; margin-bottom: 16px; flex-wrap: wrap;">
+                <input type="text" id="modalSubNoInput" placeholder="Abone No (AB-100002)" style="flex: 1; min-width: 130px; padding: 10px 12px; border: 1.5px solid #cbd5e1; border-radius: 6px; outline: none;" required>
+                <input type="text" id="modalTcNoInput" placeholder="T.C. Kimlik No (11 Hane)" maxlength="11" minlength="11" style="flex: 1; min-width: 140px; padding: 10px 12px; border: 1.5px solid #cbd5e1; border-radius: 6px; outline: none;" required>
+                <button type="submit" class="btn-pay-invoice" style="padding: 10px 16px;">Sorgula</button>
+            </form>
+
+            <div id="invoiceListContainer" class="invoice-list-container"></div>
+        </div>
+    </div>
+
+    <!-- 4. ELECTRICITY CONSUMPTION SUPPORT MODAL -->
+    <div id="supportModal" class="modal-overlay">
+        <div class="modal-content">
+            <span class="close-modal-btn" data-close="supportModal">&times;</span>
+            <div class="modal-header">
+                <h2>Elektrik Tüketim Desteği</h2>
+                <p>Sosyal destek kapsamındaki elektrik yardımı başvurusu.</p>
+            </div>
+            <form id="supportForm" class="modal-form">
+                <div class="form-group">
+                    <label for="supFullName">Başvuran Ad Soyad</label>
+                    <input type="text" id="supFullName" placeholder="Adınız ve Soyadınız" required>
+                </div>
+                <div class="form-group">
+                    <label for="supTcNo">T.C. Kimlik Numarası</label>
+                    <input type="text" id="supTcNo" placeholder="11 haneli T.C. Kimlik No" maxlength="11" minlength="11" required>
+                </div>
+                <div class="form-group">
+                    <label for="supHousehold">Hanede Yaşayan Kişi Sayısı</label>
+                    <input type="number" id="supHousehold" min="1" max="20" value="3" required>
+                </div>
+                <button type="submit" class="modal-submit-btn">Başvuruyu Gönder</button>
+            </form>
+        </div>
+    </div>
+
+   <!-- 5. REAL-TIME OUTAGE & FAULT REPORTING MODAL -->
+    <div id="faultModal" class="modal-overlay">
+        <div class="modal-content">
+            <span class="close-modal-btn" data-close="faultModal">&times;</span>
+            <div class="modal-header">
+                <h2>Anlık Arıza Bildirimi</h2>
+                <p>Bölgenizdeki elektrik kesintisi veya arızayı bildirin.</p>
+            </div>
+            <form id="faultForm" class="modal-form">
+                <div class="form-group">
+                    <label for="faultSubNo">Abone / Tesisat No</label>
+                    <input type="text" id="faultSubNo" placeholder="Örn: AB-100001" required>
+                </div>
+                <div class="form-group">
+                    <label for="faultAddress">Mahalle / Açık Adres</label>
+                    <input type="text" id="faultAddress" placeholder="Örn: Atatürk Mah. 12. Sokak No:4" required>
+                </div>
+                <div class="form-group">
+                    <label for="faultDesc">Arıza Türü / Açıklama</label>
+                    <select id="faultDesc" class="form-select">
+                        <option value="Bina / Daire Elektriği Kesik">Bina / Daire Elektriği Kesik</option>
+                        <option value="Bölgesel Şebeke Kesintisi">Bölgesel Şebeke Kesintisi</option>
+                        <option value="Sokak Aydınlatması Yanmıyor">Sokak Aydınlatması Yanmıyor</option>
+                        <option value="Sayaç / Pano Arızası">Sayaç / Pano Arızası</option>
+                    </select>
+                </div>
+                <button type="submit" class="modal-submit-btn">Arıza Kaydı Oluştur</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- 6. TARIFF & BILL CALCULATOR MODAL -->
+    <div id="calcModal" class="modal-overlay">
+        <div class="modal-content">
+            <span class="close-modal-btn" data-close="calcModal">&times;</span>
+            <div class="modal-header">
+                <h2>Tarife ve Fatura Hesaplayıcı</h2>
+                <p>Aylık tüketiminize göre tahmini fatura tutarınızı hesaplayın.</p>
+            </div>
+            <form id="calcForm" class="modal-form">
+                <div class="form-group">
+                    <label for="calcTariff">Abone Grubu / Tarife</label>
+                    <select id="calcTariff" class="form-select">
+                        <option value="2.35">Mesken (Ev) Tarifesi — 2.35 TL / kWh</option>
+                        <option value="3.80">Ticarethane (İş Yeri) — 3.80 TL / kWh</option>
+                        <option value="4.25">Sanayi Tarifesi — 4.25 TL / kWh</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="calcKwh">Aylık Tahmini Tüketim (kWh)</label>
+                    <input type="number" id="calcKwh" placeholder="Örn: 220" min="1" required>
+                </div>
+                <button type="submit" class="modal-submit-btn">Tutarı Hesapla</button>
+            </form>
+            <div id="calcResultBox" class="calc-result-box" style="display: none;"></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
